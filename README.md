@@ -37,7 +37,7 @@
 
 ## 1. التثبيت
 
-1. نزّل ملف التثبيت من [صفحة التنزيل](https://github.com/mohwfa/sanad-download/releases/latest) (اسمه مثل `Sanad-Setup-1.2.1.exe`) وشغّله.
+1. نزّل ملف التثبيت من [صفحة التنزيل](https://github.com/mohwfa/sanad-download/releases/latest) (اسمه مثل `Sanad-Setup-1.5.6.exe`) وشغّله.
    هذا الملف وحده يكفي، فكل ما يحتاجه البرنامج موجود بداخله.
 2. قد تظهر نافذة زرقاء بعنوان **«Windows protected your PC»**. هذا تنبيه عام يظهر لأن البرنامج غير موقّع رقمياً،
    ولا يعني وجود خطر. اضغط **More info** (مزيد من المعلومات) ثم **Run anyway** (تشغيل على أي حال).
