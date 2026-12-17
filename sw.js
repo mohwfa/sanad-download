@@ -1,5 +1,5 @@
 // عامل الخدمة: يحفظ ملفات الصفحة ليفتح التطبيق حتى دون إنترنت (البيانات تُحفظ مشفّرة في التطبيق نفسه).
-const SHELL = 'sanad-owner-shell-v1';
+const SHELL = 'sanad-owner-shell-v2';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(['/', '/manifest.webmanifest', '/pwa-192x192.png'])).then(() => self.skipWaiting()));
@@ -16,7 +16,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
+  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/') || url.pathname.startsWith('/staff')) return;
   // الشبكة أولاً (لأحدث نسخة من الصفحة)، ثم المحفوظ عند انقطاع الإنترنت
   e.respondWith(
     fetch(e.request)
