@@ -1,0 +1,1 @@
+import{i as e,t,x as n}from"./App-CERV-vzr.js";var r=n(),i=e();(0,r.createRoot)(document.getElementById(`root`)).render((0,i.jsx)(t,{})),`serviceWorker`in navigator&&window.addEventListener(`load`,()=>navigator.serviceWorker.register(`/staff/sw.js`,{scope:`/staff/`}).catch(()=>void 0));
