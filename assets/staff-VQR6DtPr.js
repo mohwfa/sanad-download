@@ -1,0 +1,1 @@
+import{S as e,i as t,t as n}from"./App-98_hWx3k.js";var r=e(),i=t();(0,r.createRoot)(document.getElementById(`root`)).render((0,i.jsx)(n,{})),`serviceWorker`in navigator&&window.addEventListener(`load`,()=>navigator.serviceWorker.register(`/staff/sw.js`,{scope:`/staff/`}).catch(()=>void 0));
