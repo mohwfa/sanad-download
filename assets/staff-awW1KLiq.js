@@ -1,1 +1,0 @@
-import{C as e,S as t,t as n,x as r}from"./App-QNtmYPrh.js";var i=e(),a=r();t(),(0,i.createRoot)(document.getElementById(`root`)).render((0,a.jsx)(n,{})),`serviceWorker`in navigator&&window.addEventListener(`load`,()=>navigator.serviceWorker.register(`/staff/sw.js`,{scope:`/staff/`}).catch(()=>void 0));

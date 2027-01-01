@@ -1,0 +1,1 @@
+import{C as e,T as t,t as n,w as r}from"./App-C-A-SpyZ.js";var i=t(),a=e();r(),(0,i.createRoot)(document.getElementById(`root`)).render((0,a.jsx)(n,{})),`serviceWorker`in navigator&&window.addEventListener(`load`,()=>navigator.serviceWorker.register(`/staff/sw.js`,{scope:`/staff/`}).catch(()=>void 0));
